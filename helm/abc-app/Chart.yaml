@@ -1,0 +1,5 @@
+apiVersion: v2
+name: abc-app
+description: 3-tier PHP + MySQL application
+version: 0.1.0
+appVersion: "1.0"
